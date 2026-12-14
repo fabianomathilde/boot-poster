@@ -1,0 +1,37 @@
+{
+  "template_file": "templates/post.example.txt",
+  "whatsapp_template_file": "templates/whatsapp.example.txt",
+  "title_max_words": 7,
+  "title_stop_words": [
+    "Com",
+    "Para",
+    "Kit",
+    "Envio",
+    "Original",
+    "Promoção",
+    "|",
+    "-"
+  ],
+  "sales_format": "{sales} vendidos",
+  "show_disclosure": false,
+  "disclosure": "Link de afiliado: posso ganhar uma comissão, sem custo extra para você.",
+  "default_emoji": "🔥",
+  "emoji_by_keyword": {
+    "power bank": "🔋",
+    "carregador": "🔋",
+    "fone": "🎧",
+    "headset": "🎧",
+    "parafusadeira": "🛠️",
+    "furadeira": "🛠️",
+    "mouse": "🖱️",
+    "teclado": "⌨️",
+    "smartwatch": "⌚",
+    "relógio": "⌚",
+    "caixa de som": "🔊",
+    "notebook": "💻",
+    "celular": "📱",
+    "smartphone": "📱",
+    "câmera": "📷",
+    "tv": "📺"
+  }
+}

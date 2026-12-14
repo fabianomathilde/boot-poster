@@ -1,0 +1,9 @@
+{emoji} <b>{title}</b>
+
+💰 {price_line}
+⭐ {sales_line}
+{extra}
+
+🛒 <a href="{link}">Ver oferta na Shopee</a>
+<i>Preço e estoque podem mudar a qualquer momento.</i>
+{disclosure}

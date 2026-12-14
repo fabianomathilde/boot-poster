@@ -1,0 +1,4 @@
+Item Id,Item Name,Price,Sales,Shop Name,Commission Rate,Commission,Product Link,Offer Link
+1000000001,Fone de Ouvido Bluetooth 5.3 Sem Fio Esportivo Bateria Longa Duração,"45,00",3mil+,Example Shop A,10%,"R$4,50",https://example.com/product/1000000001,https://example.com/offer/1000000001
+1000000002,Parafusadeira Furadeira Sem Fio 21V Kit Completo com Maleta,"95,99",10mil+,Example Shop B,10%,"R$9,60",https://example.com/product/1000000002,https://example.com/offer/1000000002
+1000000003,Carregador Portátil Power Bank 10000mAh Com 2 Saídas USB-C,"31,99",850,Example Shop C,10%,"R$3,20",https://example.com/product/1000000003,https://example.com/offer/1000000003

@@ -1,0 +1,17 @@
+# Local configuration and brand text (never commit)
+config.json
+overrides.json
+templates/*.txt
+!templates/*.example.txt
+.env
+
+# Data and output
+*.csv
+!examples/*.csv
+posted.json
+preview/
+images/*
+!images/.gitkeep
+
+__pycache__/
+*.pyc

@@ -1,0 +1,11 @@
+{emoji} *{title}*
+
+💰 {price_line}
+⭐ {sales_line}
+{extra}
+
+🛒 Compre aqui:
+{link}
+
+_Preço e estoque podem mudar a qualquer momento._
+{disclosure}
